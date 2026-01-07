@@ -19,6 +19,9 @@ if (xpDoHeroi<=1000) {
     mensagem = "Imortal"
 } else if (xpDoHeroi>=10001) {
     mensagem = "Radiante"
+} else{ 
+    console.log('Adicione um número válido')
+
 }
 //mensagem de saída informando o nome e o nível do herói
 console.log(`O Herói de nome ${nome} está no nível ${xpDoHeroi} ` + mensagem)
